@@ -1,4 +1,4 @@
-## Create Virtual Private Cloud Network in Google Cloud Storage
+## Create Virtual Private Cloud Network in Google Cloud Platform (GCP)
 In this section a dedicated Virtual Private Cloud (VPC) network will be setup to host the Kubernetes cluster. 
 
 Create the k8s-demo custom VPC network: 
@@ -9,9 +9,9 @@ A subnet must be provisioned with an IP address range large enough to assign a p
 
 Create the kubernetes subnet in the k8s-demo VPC network:
 
-`gcloud compute networks subnets create kubernetes \`
-  `--network kubeadm-network \`
-  `--range 10.240.0.0/24`
+`gcloud compute networks subnets create kubernetes \
+  --network k8s-demo \
+  --range 10.240.0.0/24`
 
 ## References:
 https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/
